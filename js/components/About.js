@@ -103,12 +103,12 @@ function About() {
               
               <div className="timeline-item fade-in" data-id="rqoslzbw8" data-path="js/components/About.js">
                 <div className="timeline-dot" data-id="zsvkab0qo" data-path="js/components/About.js"></div>
-                <div className="timeline-date" data-id="72bwrqeho" data-path="js/components/About.js">2024 - 2025</div>
+                <div className="timeline-date" data-id="72bwrqeho" data-path="js/components/About.js">2024 - Current </div>
                 <div className="timeline-content" data-id="lga4xjft5" data-path="js/components/About.js">
-                  <h4 className="text-xl font-semibold mb-1" data-id="3mkp7e7ly" data-path="js/components/About.js">Web Developer & Web app Creator </h4>
-                  <h5 className="text-serene-600 mb-3" data-id="ebbatsh5g" data-path="js/components/About.js">Freelancing.</h5>
+                  <h4 className="text-xl font-semibold mb-1" data-id="3mkp7e7ly" data-path="js/components/About.js">App Creator Mentor & facilator </h4>
+                  <h5 className="text-serene-600 mb-3" data-id="ebbatsh5g" data-path="js/components/About.js"></h5>
                   <p className="text-gray-600" data-id="i0olzv65f" data-path="js/components/About.js">
-                    Developed responsive websites and Webapp for clients. Optimized performance and implemented strategies.
+                    Developed Webapp & Also provide training to the students over other Countries with implemented Live session.
                   </p>
                 </div>
               </div>
