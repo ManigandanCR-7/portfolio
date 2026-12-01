@@ -44,8 +44,8 @@ function Footer() {
               </li>
               <li className="flex items-center" data-id="m9pw78lu7" data-path="js/components/Footer.js">
                 <i className="fas fa-envelope mr-3 text-serene-300" data-id="frqwsg0sl" data-path="js/components/Footer.js"></i>
-                <a href="mailto:hello@johndoe.com" className="text-serene-100 hover:text-white transition-all" data-id="6gl3xie71" data-path="js/components/Footer.js">
-                  aaron.7arun@gmail.com
+                <a href="mailto:manigandanbabu.tg@gmail.com" className="text-serene-100 hover:text-white transition-all" data-id="6gl3xie71" data-path="js/components/Footer.js">
+                  manigandanbabu.tg@gmail.com
                 </a>
               </li>
               <li className="flex items-center" data-id="9cjvdek1i" data-path="js/components/Footer.js">
